@@ -1,2 +1,3 @@
 vendored/* linguist-vendored
 build/* linguist-vendored
+source/* linguist-vendored
