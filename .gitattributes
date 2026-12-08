@@ -1,3 +1,6 @@
 vendored/** linguist-vendored
 build/** linguist-vendored
 source/** linguist-vendored
+compile.sh linguist-vendored
+run.sh linguist-vendored
+cmakelists.txt 
